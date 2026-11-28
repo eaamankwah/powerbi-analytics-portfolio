@@ -4,18 +4,33 @@
 
 This repository showcases a comprehensive collection of Power BI projects and skills acquired through DataCamp's **Data Analyst in Power BI Career Track**. The portfolio demonstrates proficiency in business intelligence, data visualization, advanced analytics, and enterprise-level reporting solutions using Microsoft Power BI.
 
-## 🎯 Career Track Certification
+##  Career Track Certification
 
 **DataCamp Data Analyst in Power BI Career Track** - 18 comprehensive courses covering the complete Power BI ecosystem from fundamentals to advanced enterprise deployment.
 
-[View Certificate](bpi_data_analyst_certificate.pdf) 📜
+[View Certificate](docs/bpi_data_analyst_certificate.pdf) 
 
-## 🛠️ Core Competencies
+##  Core Competencies
 
 ### Data Analysis & Modeling
 * **Data Preparation & Transformation**: Power Query Editor, ETL processes
 * **Advanced Data Modeling**: Star schema, relationships, data warehousing concepts
 * **Statistical Analysis**: Exploratory Data Analysis (EDA), trend analysis, time series
+
+### Repository Structure
+
+```
+powerbi-analytics-portfolio/
+├── 01-Introduction-to-Power-BI/
+├── 02-Introduction-to-DAX-in-Power-BI/
+├── ...
+├── 17-Deploying-and-Maintaining-Assets-in-Power-BI/
+├── docs/
+│   └── datacamp_pbi_certificate.pdf    # Renamed from bpi_data_analyst_certificate.pdf
+├── .gitignore                          # Ignore .DS_Store
+├── LICENSE                             # Optional MIT License file
+└── README.md                           # Fix certificate link path
+```
 
 ### Power BI Development
 * **DAX Programming**: Calculated columns, measures, complex functions
@@ -27,7 +42,7 @@ This repository showcases a comprehensive collection of Power BI projects and sk
 * **HR Analytics**: Workforce metrics, performance tracking
 * **Enterprise Deployment**: Power BI Service, workspace management, asset maintenance
 
-## 📁 Project Structure
+## Project Structure
 
 ### Foundation Courses (01-03)
 | Course | Focus Area | Key Skills |
@@ -62,7 +77,7 @@ This repository showcases a comprehensive collection of Power BI projects and sk
 | [16 - Data Connections](/16-Data-Connection-in-BI) | Data Integration | Multiple data sources, refresh strategies |
 | [17 - Deployment & Maintenance](/17-Deploying-and-Maintaining-Assets-in-Power-BI) | Enterprise Management | Power BI Service, workspaces, governance |
 
-## 🚀 Key Projects & Case Studies
+## Key Projects & Case Studies
 
 ### Customer Churn Analysis (Databel)
 * **Objective**: Investigate customer churn patterns for a telecommunications company
@@ -74,7 +89,7 @@ This repository showcases a comprehensive collection of Power BI projects and sk
 * **Techniques**: Employee lifecycle analysis, performance metrics, predictive analytics
 * **Deliverables**: Executive-level HR dashboard with KPI tracking and trend analysis
 
-## 🔧 Technical Skills Demonstrated
+## Technical Skills Demonstrated
 
 ### Power BI Ecosystem
 * **Power BI Desktop**: Report authoring, data modeling, visualization design
@@ -92,7 +107,7 @@ This repository showcases a comprehensive collection of Power BI projects and sk
 * **Business Intelligence**: KPI development, metric calculation, benchmark analysis
 * **Predictive Insights**: Forecasting, what-if scenarios, key influencer analysis
 
-## 📊 Portfolio Highlights
+## Portfolio Highlights
 
 * **18 Completed Projects**: Comprehensive coverage of Power BI capabilities
 * **Real-World Case Studies**: Applied learning with business-relevant scenarios  
@@ -100,14 +115,14 @@ This repository showcases a comprehensive collection of Power BI projects and sk
 * **Industry Best Practices**: Following Microsoft Power BI guidelines and standards
 * **Certification Validation**: DataCamp verified completion and competency
 
-## 🎯 Business Value Delivered
+## Business Value Delivered
 
 - **Data-Driven Decision Making**: Transform raw data into actionable business insights
 - **Interactive Reporting**: Self-service analytics for stakeholders across all levels
 - **Process Optimization**: Automated reporting solutions reducing manual effort
 - **Strategic Analytics**: Advanced analytics supporting business strategy and planning
 
-## 🌟 Next Steps
+## Next Steps
 
 This portfolio represents a solid foundation in Power BI analytics. Future development areas include:
 * Advanced Machine Learning integration with Power BI
@@ -120,4 +135,4 @@ This portfolio represents a solid foundation in Power BI analytics. Future devel
 *This repository demonstrates proficiency in modern business intelligence tools, data visualization best practices, and the ability to translate business requirements into technical solutions using Microsoft Power BI.*
 
 # Certificate
-[Career Track Certificate](bpi_data_analyst_certificate.pdf)
+[Career Track Certificate](docs/bpi_data_analyst_certificate.pdf)
